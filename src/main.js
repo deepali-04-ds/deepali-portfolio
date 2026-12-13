@@ -333,29 +333,29 @@ document.querySelector('#app').innerHTML = `
       <div class="digital-project-art"><span class="figma-mark"><i></i><i></i><i></i><i></i><i></i></span><strong>FIGMA</strong><small>DIGITAL EXPERIENCE</small><i>↗</i></div>
       <div class="digital-project-info"><h3>Figma — Digital Project</h3><p>Explore the interactive prototype and interface concept.</p><span>VIEW PROTOTYPE ↗</span></div>
     </a>
-    <a class="digital-project-card illustrator-project-card" href="/projects/illustrator-uprise.webp" target="_blank" rel="noopener" data-reveal>
+    <a class="digital-project-card illustrator-project-card" href="/projects/illustrator01.jpeg" target="_blank" rel="noopener" data-reveal>
       <span class="digital-project-number">04 / ADOBE ILLUSTRATOR · LOGOTYPE</span>
-      <div class="digital-project-image"><img src="/projects/illustrator-uprise.webp" alt="Uprise logotype project" loading="lazy"></div>
+      <div class="digital-project-image"><img src="/projects/illustrator01.jpeg" alt="Uprise logotype project" loading="lazy"></div>
       <div class="digital-project-info"><h3>Illustrator — Uprise</h3><p>Expressive logotype and lettering exploration.</p><span>VIEW ARTWORK ↗</span></div>
     </a>
-    <a class="digital-project-card illustrator-project-card" href="/projects/illustrator-kaige.webp" target="_blank" rel="noopener" data-reveal>
+    <a class="digital-project-card illustrator-project-card" href="/projects/illustrator02.jpeg" target="_blank" rel="noopener" data-reveal>
       <span class="digital-project-number">05 / ADOBE ILLUSTRATOR · TYPE DESIGN</span>
-      <div class="digital-project-image"><img src="/projects/illustrator-kaige.webp" alt="Kaige display typeface project" loading="lazy"></div>
+      <div class="digital-project-image"><img src="/projects/illustrator02.jpeg" alt="Kaige display typeface project" loading="lazy"></div>
       <div class="digital-project-info"><h3>Illustrator — Kaige</h3><p>Display typography and visual identity exploration.</p><span>VIEW ARTWORK ↗</span></div>
     </a>
-    <a class="digital-project-card illustrator-project-card" href="/projects/illustrator-tusky-tooth.webp" target="_blank" rel="noopener" data-reveal>
+    <a class="digital-project-card illustrator-project-card" href="/projects/illustrator03.jpeg" target="_blank" rel="noopener" data-reveal>
       <span class="digital-project-number">06 / ADOBE ILLUSTRATOR · SYMBOL</span>
-      <div class="digital-project-image"><img src="/projects/illustrator-tusky-tooth.webp" alt="Tusky Tooth symbol project" loading="lazy"></div>
+      <div class="digital-project-image"><img src="/projects/illustrator03.jpeg" alt="Tusky Tooth symbol project" loading="lazy"></div>
       <div class="digital-project-info"><h3>Illustrator — Tusky Tooth</h3><p>Bold, minimal character and symbol design.</p><span>VIEW ARTWORK ↗</span></div>
     </a>
-    <a class="digital-project-card illustrator-project-card" href="/projects/illustrator-shalu-monogram.webp" target="_blank" rel="noopener" data-reveal>
+    <a class="digital-project-card illustrator-project-card" href="/projects/illustrator04.jpeg" target="_blank" rel="noopener" data-reveal>
       <span class="digital-project-number">07 / ADOBE ILLUSTRATOR · MONOGRAM</span>
-      <div class="digital-project-image"><img src="/projects/illustrator-shalu-monogram.webp" alt="SG Shalu monogram design" loading="lazy"></div>
+      <div class="digital-project-image"><img src="/projects/illustrator04.jpeg" alt="SG Shalu monogram design" loading="lazy"></div>
       <div class="digital-project-info"><h3>Illustrator — SG Shalu</h3><p>Monogram and designer identity concept.</p><span>VIEW ARTWORK ↗</span></div>
     </a>
-    <a class="digital-project-card illustrator-project-card" href="/projects/illustrator-seahorse.webp" target="_blank" rel="noopener" data-reveal>
+    <a class="digital-project-card illustrator-project-card" href="/projects/illustrator05.jpeg" target="_blank" rel="noopener" data-reveal>
       <span class="digital-project-number">08 / ADOBE ILLUSTRATOR · BRAND SYMBOL</span>
-      <div class="digital-project-image"><img src="/projects/illustrator-seahorse.webp" alt="Seahorse brand symbol project" loading="lazy"></div>
+      <div class="digital-project-image"><img src="/projects/illustrator05.jpeg" alt="Seahorse brand symbol project" loading="lazy"></div>
       <div class="digital-project-info"><h3>Illustrator — Seahorse</h3><p>Elegant animal-inspired brand mark and symbol.</p><span>VIEW ARTWORK ↗</span></div>
     </a>
   </div>
