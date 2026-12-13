@@ -335,28 +335,28 @@ document.querySelector('#app').innerHTML = `
     </a>
     <a class="digital-project-card illustrator-project-card" href="/projects/illustrator01.jpeg" target="_blank" rel="noopener" data-reveal>
       <span class="digital-project-number">04 / ADOBE ILLUSTRATOR · LOGOTYPE</span>
-      <div class="digital-project-image"><img src="/projects/illustrator01.jpeg" alt="Uprise logotype project" loading="lazy"></div>
-      <div class="digital-project-info"><h3>Illustrator — Uprise</h3><p>Expressive logotype and lettering exploration.</p><span>VIEW ARTWORK ↗</span></div>
+      <div class="digital-project-image"><img src="/projects/illustrator01.jpeg" alt="UNO logotype project" loading="lazy"></div>
+      <div class="digital-project-info"><h3>Illustrator — UNO</h3><p>Expressive logotype and lettering exploration.</p><span>VIEW ARTWORK ↗</span></div>
     </a>
     <a class="digital-project-card illustrator-project-card" href="/projects/illustrator02.jpeg" target="_blank" rel="noopener" data-reveal>
       <span class="digital-project-number">05 / ADOBE ILLUSTRATOR · TYPE DESIGN</span>
-      <div class="digital-project-image"><img src="/projects/illustrator02.jpeg" alt="Kaige display typeface project" loading="lazy"></div>
-      <div class="digital-project-info"><h3>Illustrator — Kaige</h3><p>Display typography and visual identity exploration.</p><span>VIEW ARTWORK ↗</span></div>
+      <div class="digital-project-image"><img src="/projects/illustrator02.jpeg" alt="Kinetiq Systems display typeface project" loading="lazy"></div>
+      <div class="digital-project-info"><h3>Illustrator — Kinetiq Systems</h3><p>Display typography and visual identity exploration.</p><span>VIEW ARTWORK ↗</span></div>
     </a>
     <a class="digital-project-card illustrator-project-card" href="/projects/illustrator03.jpeg" target="_blank" rel="noopener" data-reveal>
       <span class="digital-project-number">06 / ADOBE ILLUSTRATOR · SYMBOL</span>
-      <div class="digital-project-image"><img src="/projects/illustrator03.jpeg" alt="Tusky Tooth symbol project" loading="lazy"></div>
-      <div class="digital-project-info"><h3>Illustrator — Tusky Tooth</h3><p>Bold, minimal character and symbol design.</p><span>VIEW ARTWORK ↗</span></div>
+      <div class="digital-project-image"><img src="/projects/illustrator03.jpeg" alt="Roscoe Coffee symbol project" loading="lazy"></div>
+      <div class="digital-project-info"><h3>Illustrator — Roscoe Coffee</h3><p>Bold, minimal character and symbol design.</p><span>VIEW ARTWORK ↗</span></div>
     </a>
     <a class="digital-project-card illustrator-project-card" href="/projects/illustrator04.jpeg" target="_blank" rel="noopener" data-reveal>
       <span class="digital-project-number">07 / ADOBE ILLUSTRATOR · MONOGRAM</span>
-      <div class="digital-project-image"><img src="/projects/illustrator04.jpeg" alt="SG Shalu monogram design" loading="lazy"></div>
-      <div class="digital-project-info"><h3>Illustrator — SG Shalu</h3><p>Monogram and designer identity concept.</p><span>VIEW ARTWORK ↗</span></div>
+      <div class="digital-project-image"><img src="/projects/illustrator04.jpeg" alt="Monogram Identity monogram design" loading="lazy"></div>
+      <div class="digital-project-info"><h3>Illustrator — Monogram Identity</h3><p>Monogram and designer identity concept.</p><span>VIEW ARTWORK ↗</span></div>
     </a>
     <a class="digital-project-card illustrator-project-card" href="/projects/illustrator05.jpeg" target="_blank" rel="noopener" data-reveal>
       <span class="digital-project-number">08 / ADOBE ILLUSTRATOR · BRAND SYMBOL</span>
-      <div class="digital-project-image"><img src="/projects/illustrator05.jpeg" alt="Seahorse brand symbol project" loading="lazy"></div>
-      <div class="digital-project-info"><h3>Illustrator — Seahorse</h3><p>Elegant animal-inspired brand mark and symbol.</p><span>VIEW ARTWORK ↗</span></div>
+      <div class="digital-project-image"><img src="/projects/illustrator05.jpeg" alt="Whisker Works brand symbol project" loading="lazy"></div>
+      <div class="digital-project-info"><h3>Illustrator — Whisker Works</h3><p>Elegant animal-inspired brand mark and symbol.</p><span>VIEW ARTWORK ↗</span></div>
     </a>
   </div>
   <div class="digital-footnote"><span>CORELDRAW · FIGMA · ADOBE ILLUSTRATOR</span><span>MORE DIGITAL WORK IN PROGRESS ↗</span></div>
